@@ -1,0 +1,6 @@
+site_name: 黄撤珉 的个人主页
+theme:
+  name: material
+nav:
+  - 首页: index.md
+  - 项目经历: projects.md
